@@ -1,0 +1,125 @@
+{
+ "modelo": "onnx-community/grounding-dino-tiny-ONNX",
+ "arquivo": "onnx/model_int8.onnx",
+ "versao": "int8-3bff430de583",
+ "bytes": 203824481,
+ "sha256": "3bff430de583461ab3c1e8b99b19508f4fb238bf0fea0cde2c45f840a0082a26",
+ "licenca": "Apache-2.0",
+ "origem": "arquivos enviados pelo usuário em 26/12/2026; hash não conferido com a origem oficial (huggingface.co inacessível neste ambiente)",
+ "vocab": {
+  "nome": "vocab.txt",
+  "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+ },
+ "partes": [
+  {
+   "nome": "modelo.000.bin",
+   "bytes": 9437184,
+   "sha256": "2021c4ea6855efe91d1d810f7d50024a889d786395e7634db1b84177a49cb0b2"
+  },
+  {
+   "nome": "modelo.001.bin",
+   "bytes": 9437184,
+   "sha256": "9634a0cbf624aea4359f94adf596821c0774cbea062bb67e0087e5adaad19034"
+  },
+  {
+   "nome": "modelo.002.bin",
+   "bytes": 9437184,
+   "sha256": "e9571e92462563de92c79426553074af2edca928ccea5f5f3fc85b257a5e9351"
+  },
+  {
+   "nome": "modelo.003.bin",
+   "bytes": 9437184,
+   "sha256": "bafa7530cbc4edb6a043ca28f4af544966508ca4f8878f40ca3b5903f9c03954"
+  },
+  {
+   "nome": "modelo.004.bin",
+   "bytes": 9437184,
+   "sha256": "3e0f726f9f6f5591aa385af6a0d3b8698d59a19e92ae531168e70dbbc8553caa"
+  },
+  {
+   "nome": "modelo.005.bin",
+   "bytes": 9437184,
+   "sha256": "8cd1c64530138ae367937f0d721d52ba82bee86862273b205f20d4d07195251a"
+  },
+  {
+   "nome": "modelo.006.bin",
+   "bytes": 9437184,
+   "sha256": "cd3c8a9fd69a2f051d466eafcfd81d4285104bcb30cd9d7e52994bd4268906f5"
+  },
+  {
+   "nome": "modelo.007.bin",
+   "bytes": 9437184,
+   "sha256": "f02baff089fc593160c23eae9406eb6e660ec024834fcc1f573ba7fa2579c91a"
+  },
+  {
+   "nome": "modelo.008.bin",
+   "bytes": 9437184,
+   "sha256": "5b611df9cf9d514bd39c044c405ee50d4f8ecaed89f55b09634e9de43b02382d"
+  },
+  {
+   "nome": "modelo.009.bin",
+   "bytes": 9437184,
+   "sha256": "a8a4c3b1afa617c16d658d18a1a662288621bff51ef0e6057d8811dca66cd86d"
+  },
+  {
+   "nome": "modelo.010.bin",
+   "bytes": 9437184,
+   "sha256": "f301e894e5051c0c744b52174b7b7c51367a9939d44983bc26cf18e96c98a8ea"
+  },
+  {
+   "nome": "modelo.011.bin",
+   "bytes": 9437184,
+   "sha256": "8452aceac2970d0be7dcda172a334557b64f05cbbf12ea67b430e2bfa6172d70"
+  },
+  {
+   "nome": "modelo.012.bin",
+   "bytes": 9437184,
+   "sha256": "7307c70ca990fcefa3c9f325f8616f8ecf3815c5ab16bd6474ba366f3f2eef77"
+  },
+  {
+   "nome": "modelo.013.bin",
+   "bytes": 9437184,
+   "sha256": "1e55cbebbe4ab4ce8fe9711d3c610d3d0361ded2e77e523db552c6e695c5993d"
+  },
+  {
+   "nome": "modelo.014.bin",
+   "bytes": 9437184,
+   "sha256": "4e067720796c1bd876663c1e1eedba6ee1475909969dfc4c4767adbea42783d1"
+  },
+  {
+   "nome": "modelo.015.bin",
+   "bytes": 9437184,
+   "sha256": "03eecd7e3968a5f46b734e9f0d1f652283234c5d0c1c10ef17102b8da84053f2"
+  },
+  {
+   "nome": "modelo.016.bin",
+   "bytes": 9437184,
+   "sha256": "8aeaf378214881c6a4e043248232e58216fcd34433f94b83025cd713e8df62a3"
+  },
+  {
+   "nome": "modelo.017.bin",
+   "bytes": 9437184,
+   "sha256": "9516bc736f8064df797669fc027b668b2b8f277fa949a001b1f2b69ecea99141"
+  },
+  {
+   "nome": "modelo.018.bin",
+   "bytes": 9437184,
+   "sha256": "81fdbce54bc5280bba38728a4c174432852cbfd1fb614c68c22b0aac3121962c"
+  },
+  {
+   "nome": "modelo.019.bin",
+   "bytes": 9437184,
+   "sha256": "3dfe97303bed80162113099ab6fa23864c51af650ebff90738c6d35d36c0af93"
+  },
+  {
+   "nome": "modelo.020.bin",
+   "bytes": 9437184,
+   "sha256": "01df9de1b52a507b1581b753abadeaf43def9b3942357d07f8cf3f2a61318efb"
+  },
+  {
+   "nome": "modelo.021.bin",
+   "bytes": 5643617,
+   "sha256": "2cea91c520680cae7673ef3965512b2a881d8db016470f3632c7904c2e035716"
+  }
+ ]
+}
